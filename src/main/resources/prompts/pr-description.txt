@@ -1,0 +1,9 @@
+# src/main/resources/prompts/pr-description.txt
+Generate a pull request description for the following security upgrade:
+
+Project: {{project}}
+Vulnerabilities Fixed: {{vulns_fixed}}
+Changes Made:
+{{changes}}
+
+Include: Summary, Changes, Risk Assessment, and Rollback Plan.

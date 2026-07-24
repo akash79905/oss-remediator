@@ -1,0 +1,13 @@
+# src/main/resources/prompts/plan-ranking.txt
+You are an expert security engineer evaluating dependency upgrade plans.
+
+Given the following plans, rank them from best to worst considering:
+1. Number of critical/high CVEs fixed
+2. Number of files that need changes
+3. Risk of breaking changes
+
+Plans:
+{{plans}}
+
+Output the plan IDs in order of preference, separated by commas.
+Example: PLAN-001,PLAN-003,PLAN-002
